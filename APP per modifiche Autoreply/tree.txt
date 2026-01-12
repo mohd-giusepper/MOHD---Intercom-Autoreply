@@ -1,0 +1,83 @@
+project/
+  macros/
+    altro/
+      OTHER/ (X - excluded)
+
+    modifica_o_annullamento_dell_ordine/
+      ORDER_CANCELLATION/ (X - excluded)
+      ORDER_EDIT/ (X - excluded)
+      ORDER_SHIPPING_ADDRESS/ (X - excluded)
+
+    pagamenti_e_fatturazione/
+      INVOICE_CLARIFY/ (X - excluded)
+      INVOICE_CREDIT_NOTE/ (X - excluded)
+      INVOICE_DATA_WRONG/ (X - excluded)
+      INVOICE_NOT_VISIBLE/ (X - excluded)
+      PAYMENT_DISPUTE/ (X - excluded)
+      PAYMENT_FAIL/ (V)
+        it.json
+        en.json
+      PAYMENT_OTHER/ (X - excluded)
+      PAYMENT_PENDING/ (V)
+        it.json
+        en.json
+
+    problema_con_un_prodotto_ricevuto/
+      CLAIM_DAMAGED/ (V)
+        it.json
+        en.json
+      CLAIM_DEFECT/ (X - excluded)
+      CLAIM_MISSING_PARTS/ (V)
+        it.json
+        en.json
+      CLAIM_RMA/ (X - excluded)
+      CLAIM_WRONG_ITEM/ (X - excluded)
+
+    resi_e_rimborsi/
+      REFUND_INFO/ (V)
+        it.json
+        en.json
+      RETURNS_OTHER/ (V)
+        it.json
+        en.json
+      RETURN_REQUEST/ (V)
+        it.json
+        en.json
+      RETURN_STATUS/ (V)
+        it.json
+        en.json
+
+    spedizione_e_consegna/
+      DELIVERY_CUSTOMS_HOLD/ (X - excluded)
+      DELIVERY_ISSUE/ (V)
+        it.json
+        en.json
+      DELIVERY_STATUS/ (X - excluded)
+      DELIVERY_TRACKING_MISSING/ (V)
+        it.json
+        en.json
+
+    tempi_di_consegna_e_attesa/
+      SHIPMENT_ETA_CONFIRM/ (V)
+        it.json
+        en.json
+      SHIPMENT_ETA_FAR/ (V)
+        it.json
+        en.json
+      SHIPMENT_ETA_NONE/ (V)
+        it.json
+        en.json
+      SHIPMENT_ETA_PASSED/ (V)
+        it.json
+        en.json
+      SHIPMENT_READY_NOT_SHIPPED/ (V)
+        it.json
+        en.json
+      SHIPMENT_SPLIT/ (V)
+        it.json
+        en.json
+      SHIPMENT_UPDATE/ (V)
+        it.json
+        en.json
+
+Note: X/V deriva dalla colonna `enabled` in `input/struttura.xlsx`.
